@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VulnRadar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>VulnRadar</h1>
+  <p>Ευπάθειες με γνωστή εκμετάλλευση. Πηγές: CISA KEV και FIRST EPSS.</p>
+  <input id="search" type="search" placeholder="π.χ. microsoft, fortinet, chrome" aria-label="Αναζήτηση">
+  <label><input id="ransom" type="checkbox"> Μόνο ransomware</label>
+  <p id="status" role="status">Φόρτωση…</p>
+  <div id="vendors"></div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Σκορ</th><th>CVE</th><th>Κατασκευαστής</th><th>Προϊόν</th><th>Περιγραφή</th><th>Προστέθηκε</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
