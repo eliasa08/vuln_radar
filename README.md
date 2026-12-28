@@ -28,4 +28,5 @@ To cross-reference your product list against the compiled vulnerability data, ru
 go run matcher/main.go web/data.json inventory.txt
 ```
 ## Contact
-# Contact with creator : eliasadam12@outlook.com
+
+Contact with creator : eliasadam12@outlook.com
